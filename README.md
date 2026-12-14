@@ -1,4 +1,4 @@
-# 🎓 Student Performance Prediction
+#  Student Performance Prediction
 
 A machine learning and deep learning project that predicts whether a student will **pass or fail** (and their **final exam score**) from study habits, attendance, family background and lifestyle factors.
 
@@ -6,7 +6,7 @@ The project covers the full workflow: data inspection, feature engineering, visu
 
 ---
 
-## 📌 Features
+##  Features
 
 - Data loading and inspection with **Pandas**
 - Custom **EngagementScore** feature built with **NumPy** (weighted study hours + attendance + tutoring sessions)
@@ -19,7 +19,7 @@ The project covers the full workflow: data inspection, feature engineering, visu
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 student-performance-prediction/
@@ -47,7 +47,7 @@ student-performance-prediction/
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 `student_performance_data.txt` contains one row per student (about 600 students) with these columns:
 
@@ -70,7 +70,7 @@ student-performance-prediction/
 
 ---
 
-## ⚙️ Installation
+##  Installation
 
 ```bash
 # 1. Clone the repository
@@ -88,7 +88,7 @@ pip install -r req.txt
 
 ---
 
-## 🚀 Usage
+##  Usage
 
 Run the scripts **in this order**, because the deep learning scripts need `processed_features.csv`.
 
@@ -107,7 +107,7 @@ You can also open `student.ipynb` in Jupyter or VS Code.
 
 ---
 
-## 🧠 Methodology
+##  Methodology
 
 1. **Feature engineering:** `EngagementScore` = weighted average of normalised study hours (50%), attendance (30%) and tutoring sessions (20%).
 2. **Encoding:** ordinal mapping for parental education and motivation level, one-hot encoding for the other categorical columns.
@@ -120,7 +120,7 @@ You can also open `student.ipynb` in Jupyter or VS Code.
 
 ---
 
-## 📈 Results
+##  Results
 
 ### Random Forest classifier (Pass/Fail), 120 test students
 
@@ -159,7 +159,7 @@ Validation accuracy levels off at about **73%**, with early stopping preventing 
 
 ---
 
-## 🔍 Key Insights
+## Key Insights
 
 - Students who pass study noticeably more hours per week than those who fail.
 - Past exam performance and overall engagement are the strongest predictors of passing.
@@ -168,7 +168,7 @@ Validation accuracy levels off at about **73%**, with early stopping preventing 
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 - Add validation/test curves for the PyTorch model
 - Hyperparameter tuning (GridSearchCV / Optuna)
@@ -178,13 +178,13 @@ Validation accuracy levels off at about **73%**, with early stopping preventing 
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · TensorFlow/Keras · PyTorch
 
 ---
 
-## 👤 Author
+##  Author
 
 **Shaghal Kumar**
 B.Tech Computer Science Engineering (Data Science), Government Engineering College Arwal
@@ -192,6 +192,6 @@ B.Tech Computer Science Engineering (Data Science), Government Engineering Colle
 
 ---
 
-## 📄 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
