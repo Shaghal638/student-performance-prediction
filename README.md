@@ -188,7 +188,7 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · TensorFlow
 
 **Shaghal Kumar**
 B.Tech Computer Science Engineering (Data Science), Government Engineering College Arwal
-📧 shaghalkumar638@gmail.com
+ shaghalkumar638@gmail.com
 
 ---
 
